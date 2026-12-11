@@ -6,7 +6,7 @@ nav_order: 2
 # Getting started
 
 ## Add the theme
-After you add Nullframe from the Shopify Theme Store, it appears in your theme library in
+After you add Reticle from the Shopify Theme Store, it appears in your theme library in
 **Online Store > Themes**. Click **Customize** to open the theme editor and set it up before you
 publish it. Your live store doesn't change until you click **Publish**.
 

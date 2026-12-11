@@ -70,7 +70,7 @@ To show colors as swatches:
 ### Buy buttons
 | Setting | What it does |
 | --- | --- |
-| **Show dynamic checkout buttons** | Adds Shopify's express checkout buttons (Shop Pay, Apple Pay, Google Pay, PayPal and others, depending on your payment settings) under **Add to cart**. |
+| **Show dynamic checkout buttons** | Adds Shopify's express checkout buttons (Shop Pay, Apple Pay, Google Pay, PayPal and others, depending on your payment settings) under **Add to cart**. While it shows, the express button is the filled one and **Add to cart** is outlined, so the page has one main button. |
 
 **Add to cart** opens the [cart drawer](cart.md) with the new item. When the chosen variant is sold
 out, the button says *Sold out* and can't be pressed.
@@ -87,6 +87,8 @@ appears; there's nothing to set in the theme.
 | **Say when a variant is out of stock** | Shows *Out of stock* for sold-out variants. |
 
 The status always reflects your real inventory: the theme never shows invented scarcity.
+
+When some variant of the product has a message, the block keeps its line for every variant (empty when the chosen one has nothing to say), so the page doesn't move as shoppers switch variants. When no variant has one, it takes no space.
 
 ## Technical specs
 The **Technical specs** section shows a product's specs as groups that open and close, such as

@@ -1,7 +1,7 @@
 # The public documentation site. GitHub Pages builds it from these Markdown files with the
 # Just the Docs theme (MIT); each page's front matter sets its menu title and order.
-title: Nullframe theme documentation
-description: How to set up and use the Nullframe theme for Shopify.
+title: Reticle theme documentation
+description: How to set up and use the Reticle theme for Shopify.
 remote_theme: just-the-docs/just-the-docs@v0.12.0
 plugins:
   - jekyll-remote-theme

@@ -5,10 +5,13 @@ nav_order: 8
 
 # Cart
 
-Nullframe has a cart drawer, which opens over the page, and a cart page at `/cart`.
+Reticle has a cart drawer, which opens over the page, and a cart page at `/cart`.
 
 ## Cart drawer
 The drawer opens when a customer adds a product to the cart or clicks the cart icon in the header.
+After **Add to cart** it opens right away and its items appear as soon as the cart is updated. If
+the product can't be added (for example, there's no more stock), the drawer closes and the reason
+shows under the button.
 It lists each item with its image, variant, subscription plan, gift card recipient and unit price,
 with buttons to change the quantity or remove it. Under the items are the discounts, the subtotal,
 a note about taxes and shipping, and the **Checkout** button.

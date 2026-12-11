@@ -37,7 +37,7 @@ Numbers in prices and specs line up in columns in most fonts.
 | **Page margin** | The space between the content and the edges of the window, from 10 to 100 px. |
 
 ## Colors
-Nullframe uses four colors. Every other shade (card backgrounds, panels, dividers, secondary
+Reticle uses four colors. Every other shade (card backgrounds, panels, dividers, secondary
 text) is mixed from **Background** and **Text**, so a light palette works as well as a dark one.
 
 | Setting | What it does |
@@ -46,7 +46,7 @@ text) is mixed from **Background** and **Text**, so a light palette works as wel
 | **Text** | Body text and headings. |
 | **Accent color** | Buttons, links, the focus outline, selected options and highlights. |
 | **Text on accent** | Text and icons on buttons filled with the accent. |
-| **Corner radius** | Rounds text fields, buttons and option buttons, from 0 to 10 px. |
+| **Corner radius** | Rounds text fields, buttons, option buttons and the focus outline, from 0 to 10 px. |
 
 ### Contrast notices
 While you edit, the theme checks your colors against the WCAG contrast levels that keep text
@@ -70,7 +70,7 @@ icons on or off in the footer's **Show social media icons** setting). Leave a fi
 that icon.
 
 ## Style preset
-The theme has one style, **Nullframe**. To go back to it after experimenting, use these values:
+The theme has one style, **Reticle**. To go back to it after experimenting, use these values:
 
 | Setting | Value |
 | --- | --- |

@@ -4,9 +4,9 @@ nav_order: 1
 permalink: /
 ---
 
-# Nullframe theme documentation
+# Reticle theme documentation
 
-Nullframe is a Shopify theme for stores that sell gaming gear and other technical products: mice,
+Reticle is a Shopify theme for stores that sell gaming gear and other technical products: mice,
 keyboards, headsets, mousepads and accessories. Product pages are built around a large product
 image, a technical specs table filled from your product data, and, if you add them, 3D models that
 customers can turn and place in their room.
