@@ -5,8 +5,8 @@ nav_order: 12
 
 # Support
 
-<!-- TODO: link the support contact form here and in README.md once it exists. -->
-To ask a question or report a problem, use our **support form**. We reply within two business
+To ask a question or report a problem, use our
+[support form](https://form.jotform.com/263438306503050). We reply within two business
 days, and you'll get an automatic confirmation by email as soon as you send it.
 
 ## Before you write
