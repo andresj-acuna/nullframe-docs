@@ -1,0 +1,86 @@
+---
+title: Theme settings
+nav_order: 3
+---
+
+# Theme settings
+
+Theme settings apply to the whole store. In the theme editor, open them with the gear icon
+(**Theme settings**) in the left sidebar.
+
+## Logo
+| Setting | What it does |
+| --- | --- |
+| **Logo image** | Shown in the header, on the password page and on the gift card page. Without a logo, the store name is shown. Any shape works: wide, square or tall. |
+| **Logo width** | The largest width, from 50 to 300 px. Tall or square logos are limited by the header height instead. |
+| **Mobile logo** | Optional. Shown in the header on screens narrower than 750 px instead of the logo, such as your symbol without the name. Square or wide images work best. |
+
+Upload logos as PNG or SVG with a transparent background, so they sit on any background color.
+
+## Favicon
+**Favicon image** is the small icon browsers show in the tab. Use a square image of at least
+32 × 32 px; a simple symbol reads better than a full logo at that size.
+
+## Typography
+| Setting | What it does |
+| --- | --- |
+| **Body** | The font for text, buttons, forms and the prices in product cards. |
+| **Headings** | The font for page titles, section headings, product titles, the price on the product page, cart totals, the gift card balance, FAQ questions, spec group titles, filter names, the top items of the phone menu, and your store name when there's no logo. |
+
+Both use Shopify's font library, so the fonts load from Shopify and need no license of your own.
+Numbers in prices and specs line up in columns in most fonts.
+
+## Layout
+| Setting | What it does |
+| --- | --- |
+| **Page width** | **Narrow** keeps content within 1440 px; **Wide** lets it grow to 1760 px on large screens. |
+| **Page margin** | The space between the content and the edges of the window, from 10 to 100 px. |
+
+## Colors
+Nullframe uses four colors. Every other shade (card backgrounds, panels, dividers, secondary
+text) is mixed from **Background** and **Text**, so a light palette works as well as a dark one.
+
+| Setting | What it does |
+| --- | --- |
+| **Background** | The page background. |
+| **Text** | Body text and headings. |
+| **Accent color** | Buttons, links, the focus outline, selected options and highlights. |
+| **Text on accent** | Text and icons on buttons filled with the accent. |
+| **Corner radius** | Rounds text fields, buttons and option buttons, from 0 to 10 px. |
+
+### Contrast notices
+While you edit, the theme checks your colors against the WCAG contrast levels that keep text
+readable, and shows a notice at the top of the preview (never on your live store):
+
+- *Your accent color is hard to read as text on this background, so the theme uses an adjusted
+  version for text, links and focus outlines.* Buttons and other fills keep your exact accent; only
+  text-sized uses are lightened or darkened. If you'd rather keep your exact color everywhere,
+  choose a brighter accent on a dark background, or a darker one on a light background.
+- *Secondary text is below 4.5:1 on this background.* Choose a text color with more contrast with
+  the background.
+- *Text on the accent is below 4.5:1.* Choose a darker or lighter **Text on accent**.
+
+Accents that work well on the default black background: green #39FF6A, cyan #00E1FF, amber
+#FFB020, violet #A57BFF (the default), magenta #FF3DCB and red #FF4D4D.
+
+## Social media
+Add the full address of each profile: **Instagram**, **TikTok**, **YouTube**, **Twitch**,
+**Discord**, **X** and **Facebook**. Each one you fill in shows as an icon in the footer (turn the
+icons on or off in the footer's **Show social media icons** setting). Leave a field empty to hide
+that icon.
+
+## Style preset
+The theme has one style, **Nullframe**. To go back to it after experimenting, use these values:
+
+| Setting | Value |
+| --- | --- |
+| **Body** | Schibsted Grotesk Regular |
+| **Headings** | Unbounded Bold |
+| **Page width** | Narrow |
+| **Page margin** | 24 px |
+| **Background** | #0F0F0F |
+| **Text** | #FFFFFF |
+| **Accent color** | #A57BFF |
+| **Text on accent** | #000000 |
+| **Corner radius** | 4 px |
+| **Logo width** | 140 px |
