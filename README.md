@@ -36,5 +36,5 @@ These pages explain every setting the theme has, in the words you see in the the
 
 ## Help
 - [FAQ](faq.md)
-- [Support form](https://form.jotform.com/263438306503050): ask a question or report a problem.
+- [Support form](https://form.jotform.com/263445913570662): ask a question or report a problem.
 - [Support](support.md): what to include when you write and what support covers.

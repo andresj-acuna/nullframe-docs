@@ -6,7 +6,7 @@ nav_order: 12
 # Support
 
 To ask a question or report a problem, use our
-[support form](https://form.jotform.com/263438306503050). We reply within two business
+[support form](https://form.jotform.com/263445913570662). We reply within two business
 days, and you'll get an automatic confirmation by email as soon as you send it.
 
 ## Before you write
